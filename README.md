@@ -115,7 +115,7 @@ Python shielding calculations with tests and CI.
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrew_Allan-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/theonlyallana)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrew_Allan-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/andrewallanwork)
 
 ---
 
